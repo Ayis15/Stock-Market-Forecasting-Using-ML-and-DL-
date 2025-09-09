@@ -1,6 +1,6 @@
 # Stock-Market-Forecasting-Using-ML-and-DL
 
-# 📈 Stock Market Prediction Web App
+# Stock Market Prediction Web App
 
 An **AI-powered stock market prediction dashboard** built with **Streamlit** and **Keras**.  
 This project is more than just a model — it is a **full-stack workflow** that takes raw market data, trains a predictive model, and serves it through a **web application** where anyone can interact with predictions in real time.
